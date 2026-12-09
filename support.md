@@ -15,7 +15,7 @@ Open Tally, type your passcode on the calculator, then press =. If you turned on
 If Face ID is on, press and hold = to open the vault, then change your passcode in Settings. Because your vault is encrypted on your device and we never receive your passcode, we cannot recover it for you.
 
 **Are my photos uploaded anywhere?**
-No. Everything is encrypted and stays on your iPhone. Tally has no ads, no analytics and no account.
+No. Everything is encrypted and stays on your iPhone. Tally has no ads, no tracking and no account. If you choose to share anonymous usage stats, they never include anything in your vault, and you can turn them off in Settings › Privacy.
 
 **Will moving photos into Tally delete them from Photos?**
 No. After an import Tally asks whether you'd like to remove the originals. That's optional, iOS asks you to confirm, and removed photos stay in Recently Deleted for 30 days.
